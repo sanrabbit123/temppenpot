@@ -1,0 +1,2 @@
+#!/bin/bash
+clojure -T:build clean && clojure -T:build jar && rm -rf /home/ubuntu/penpot/backend/penpot.jar && rm -rf /home/ubuntu/penpot/backend/classes && cd /home/ubuntu/penpot/sourceCode/penpot/backend/target && mv /home/ubuntu/penpot/sourceCode/penpot/backend/target/penpot.jar  /home/ubuntu/penpot/backend/ && mv /home/ubuntu/penpot/sourceCode/penpot/backend/target/classes  /home/ubuntu/penpot/backend/

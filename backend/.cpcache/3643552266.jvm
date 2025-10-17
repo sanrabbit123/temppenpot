@@ -1,0 +1,3 @@
+-Dlog4j2.configurationFile=log4j2-devenv-repl.xml
+--sun-misc-unsafe-memory-access=allow
+--enable-native-access=ALL-UNNAMED
